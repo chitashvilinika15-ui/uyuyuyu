@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinemaPlus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2 class="logo">Cinema<span>Plus</span></h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#coming">Coming Soon</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <input type="text" id="search" placeholder="Search movies...">
+        <button id="darkBtn">Dark Mode</button>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to CinemaPlus</h1>
+        <p>Watch your favorite movies and enjoy the best cinema experience.</p>
+        <button onclick="showTrailer('Avatar')">Watch Trailer</button>
+    </section>
+
+    <section class="movies" id="movies">
+        <h1>Our Movies</h1>
+
+        <div class="filters">
+            <button class="filter" data-genre="All">All</button>
+            <button class="filter" data-genre="Action">Action</button>
+            <button class="filter" data-genre="Comedy">Comedy</button>
+            <button class="filter" data-genre="Drama">Drama</button>
+            <button class="filter" data-genre="Horror">Horror</button>
+        </div>
+
+        <div class="sort">
+            <button id="lowSort">Rating: Low to High</button>
+            <button id="highSort">Rating: High to Low</button>
+        </div>
+
+        <h3>Favorites: <span id="favCount">0</span></h3>
+        <button id="clearFav">Clear Favorites</button>
+
+        <div class="movie-container" id="movieContainer"></div>
+
+        <h2>My Favorite Movies</h2>
+        <div class="movie-container" id="favoriteContainer"></div>
+    </section>
+
+    <section class="coming" id="coming">
+        <h1>Coming Soon</h1>
+
+        <div class="coming-container">
+            <div class="coming-card">
+                <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg">
+                <h3>Superman</h3>
+                <p>Coming Soon - 2025</p>
+            </div>
+
+            <div class="coming-card">
+                <img src="https://image.tmdb.org/t/p/w500/q0bCG4NX32iIEsRFZqRtuvzNCyZ.jpg">
+                <h3>Fantastic Four</h3>
+                <p>Coming Soon - 2025</p>
+            </div>
+
+            <div class="coming-card">
+                <img src="https://image.tmdb.org/t/p/w500/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg">
+                <h3>Jurassic World</h3>
+                <p>Coming Soon - 2025</p>
+            </div>
+        </div>
+    </section>
+    <section class="booking" id="booking">
+        <h1>Book Your Ticket</h1>
+        <form id="bookingForm">
+            <input type="text" id="userName" placeholder="Your Name" required>
+            <select id="movieSelect">
+                <option value="Avatar">Avatar</option>
+                <option value="Titanic">Titanic</option>
+                <option value="Joker">Joker</option>
+                <option value="The Dark Knight">The Dark Knight</option>
+                <option value="Frozen">Frozen</option>
+                <option value="IT">IT</option>
+                <option value="Avengers">Avengers</option>
+                <option value="The Lion King">The Lion King</option>
+                <option value="Interstellar">Interstellar</option>
+                <option value="Scream">Scream</option>
+            </select>
+            <input type="number" id="ticketCount" placeholder="Number of tickets" min="1" required>
+            <p>Price per ticket: $10</p>
+            <h3>Total Price: $<span id="totalPrice">0</span></h3>
+            <button type="submit">Checkout</button>
+        </form>
+    </section>
+    <footer id="contact">
+        <h2>CinemaPlus</h2>
+        <p>Email: cinema@gmail.com</p>
+        <p>Phone: +995 555 123 456</p>
+        <p>Follow us: Instagram | Facebook | YouTube</p>
+        <p>© 2026 CinemaPlus. All rights reserved.</p>
+    </footer>
+    <button id="topBtn">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

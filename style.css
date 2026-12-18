@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+header {
+    background-color: #1c1c1c;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+}
+
+.logo span {
+    color: red;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: red;
+}
+
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: darkred;
+    transform: scale(1.05);
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.hero {
+    height: 400px;
+    background: linear-gradient(to right, #000, #541111);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.movies {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.movies h1, .coming h1, .booking h1 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.filters, .sort {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.movies h3 {
+    margin: 15px;
+}
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.movie-card {
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 15px;
+}
+
+.movie-info h3 {
+    margin: 5px;
+}
+
+.movie-info p {
+    color: #ccc;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.rating {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    padding: 7px;
+    border-radius: 5px;
+}
+
+.movie-info button {
+    margin: 5px 2px;
+    font-size: 12px;
+}
+
+.coming {
+    padding: 50px 5%;
+    text-align: center;
+    background-color: #1a1a1a;
+}
+
+.coming-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.coming-card {
+    background-color: #292929;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 15px;
+}
+
+.coming-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.coming-card h3 {
+    margin: 15px;
+}
+
+.booking {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#bookingForm {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #222;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#bookingForm input,
+#bookingForm select {
+    width: 100%;
+}
+
+footer {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    font-size: 20px;
+}
+
+.light {
+    background-color: #eee;
+    color: #111;
+}
+
+.light header,
+.light footer,
+.light .coming {
+    background-color: #ddd;
+}
+
+.light .movie-card,
+.light .coming-card,
+.light #bookingForm {
+    background-color: white;
+    color: black;
+}
+
+.light .movie-info p {
+    color: #444;
+}
+
+@media (max-width: 1000px) {
+    .movie-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .movie-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .coming-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 450px) {
+    .movie-container {
+        grid-template-columns: 1fr;
+    }
+}
